@@ -1,0 +1,23 @@
+# Godot 4: caché del editor y arte importado (se regenera solo)
+.godot/
+
+# Plantilla de build de Android generada por el editor (pesa ~1 GB)
+/android/
+
+# Exportaciones y binarios
+/build/
+/export/
+*.exe
+*.pck
+*.apk
+*.aab
+
+# Firmas de Android: NUNCA subir al repo
+*.keystore
+*.jks
+*.p12
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
